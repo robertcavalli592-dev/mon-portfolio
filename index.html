@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- === BALISES SEO AVANCÉES === -->
+    <title>Nguezana Robert - Futur Développeur Full Stack | Expert Web & Mobile</title>
+    <meta name="description" content="Élève en Terminale TI passionné par le développement web et mobile. Compétences en HTML, CSS, JavaScript, C. Basé dans l'Extrême-Nord Cameroun.">
+    <meta name="keywords" content="développeur web cameroun, développeur full stack, terminale TI, HTML CSS JavaScript, programmation web, applications mobiles">
+    <meta name="author" content="Nguezana Robert">
+    <meta name="robots" content="index, follow, max-snippet:150, max-image-preview:large">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- === RÉSEAUX SOCIAUX === -->
+    <meta property="og:title" content="Nguezana Robert - Futur Développeur Full Stack">
+    <meta property="og:description" content="Passionné de développement web & mobile - HTML, CSS, JavaScript, C - En formation Terminale TI">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://portfolionguezanarobert.netlify.app">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    
+    <!-- === TWITTER === -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nguezana Robert - Développeur Web">
+    <meta name="twitter:description" content="Futur développeur full stack passionné par les technologies web">
+    
+    <!-- === SCHEMA.ORG AMÉLIORÉ === -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nguezana Robert",
+        "jobTitle": "Futur Développeur Full Stack",
+        "url": "https://portfolionguezanarobert.netlify.app",
+        "email": "nguezanarobert16@gmail.com",
+        "telephone": "+237640246820",
+        "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Extrême-Nord",
+            "addressCountry": "CM"
+        },
+        "knowsAbout": [
+            "HTML5",
+            "CSS3", 
+            "JavaScript",
+            "Programmation C",
+            "Développement Web",
+            "Développement Mobile"
+        ],
+        "hasCredential": [
+            "BEPC Série Espagnol",
+            "Probatoire TI",
+            "Terminale TI en cours"
+        ],
+        "description": "Élève passionné en Terminale TI, futur développeur full stack spécialisé web et mobile"
+    }
+    </script>
+    
+    <!-- === ICONES ET MANIFEST === -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- === PRELOAD CSS === -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- === FONTS OPTIMISÉES === -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- === LOADING SCREEN === -->
+    <div id="loading" class="loading">
+        <div class="loading-spinner"></div>
+        <p>Chargement...</p>
+    </div>
+
+    <!-- === NAVIGATION AMÉLIORÉE === -->
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <span class="logo-text">Nguezana Robert</span>
+            </a>
+            
+            <!-- Menu Desktop -->
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#parcours" class="nav-link">Parcours</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#objectifs" class="nav-link">Objectifs</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Menu Mobile -->
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- === HERO SECTION AMÉLIORÉE === -->
+    <section id="accueil" class="hero" aria-label="Présentation principale">
+        <div class="hero-background">
+            <div class="hero-particles" id="particles-js"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🎯 Futur Développeur Full Stack</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Je suis</span>
+                <span class="title-name">Nguezana Robert</span>
+            </h1>
+            
+            <p class="hero-description">
+                Élève passionné en <strong>Terminale TI</strong> spécialisé dans le développement web et mobile. 
+                Je crée des solutions digitales innovantes avec les technologies modernes.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Projets</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label">Années d'étude</span>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">
+                    <span>Voir mes réalisations</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Discutons de votre projet</span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- === SECTION PARCOURS AVEC TIMELINE === -->
+    <section id="parcours" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mon Parcours Académique</h2>
+                <p class="section-subtitle">De la découverte à la passion pour l'informatique</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - Présent</div>
+                        <h3>Terminale TI - Technologie de l'Informatique</h3>
+                        <p>Spécialisation en développement logiciel et technologies de l'information</p>
+                        <ul class="timeline-skills">
+                            <li>Algorithmie avancée</li>
+                            <li>Développement web</li>
+                            <li>Bases de données</li>
+                            <li>Réseaux informatiques</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - 2023</div>
+                        <h3>Probatoire TI</h3>
+                        <p>Introduction aux concepts fondamentaux de la programmation et du développement</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021 - 2022</div>
+                        <h3>BEPC Série Espagnol</h3>
+                        <p>Diplôme obtenu avec mention, première approche des langues et technologies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SECTION COMPÉTENCES AVANCÉE === -->
+    <section id="competences" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Compétences Techniques</h2>
+                <p class="section-subtitle">Une progression constante dans l'apprentissage des technologies web</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skills-main">
+                    <h3>Technologies Maîtrisées</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-header">
+                                <div class="skill-icon">🌐</div>
+                                <h4>HTML5</h4>
+                                <span class="skill-percent">59%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="59"></div>
+                            </div>
+                            <p>Structure sémantique, accessibilité, bonnes pratiques</p>
+                        </div>
+                        
+                        <div class="skill-card">
+                            <div class="skill-header">
+                                <div class="skill-icon">🎨</div>
+                                <h4>CSS3</h4>
+                                <span class="skill-percent">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="50"></div>
+                            </div>
+                            <p>Flexbox, Grid, animations, design responsive</p>
+                        </div>
+                        
+                        <div class="skill-card">
+                            <div class="skill-header">
+                                <div class="skill-icon">⚡</div>
+                                <h4>JavaScript</h4>
+                                <span class="skill-percent">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="50"></div>
+                            </div>
+                            <p>ES6+, DOM manipulation, événements, fonctions</p>
+                        </div>
+                        
+                        <div class="skill-card">
+                            <div class="skill-header">
+                                <div class="skill-icon">🔧</div>
+                                <h4>Langage C</h4>
+                                <span class="skill-percent">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="50"></div>
+                            </div>
+                            <p>Algorithmie, structures de données, pointeurs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-roadmap">
+                    <h3>Feuille de Route d'Apprentissage</h3>
+                    <div class="roadmap">
+                        <div class="roadmap-item current">
+                            <div class="roadmap-phase">Phase 1</div>
+                            <h4>Frontend Avancé</h4>
+                            <ul>
+                                <li>React.js</li>
+                                <li>Vue.js</li>
+                                <li>SASS/SCSS</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="roadmap-item next">
+                            <div class="roadmap-phase">Phase 2</div>
+                            <h4>Backend & Bases</h4>
+                            <ul>
+                                <li>Node.js & Express</li>
+                                <li>PHP & MySQL</li>
+                                <li>API REST</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="roadmap-item future">
+                            <div class="roadmap-phase">Phase 3</div>
+                            <h4>Full Stack & Mobile</h4>
+                            <ul>
+                                <li>React Native</li>
+                                <li>Bases de données NoSQL</li>
+                                <li>DevOps basics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SECTION PROJETS AVEC FILTRES === -->
+    <section id="projets" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Réalisations</h2>
+                <p class="section-subtitle">Des projets concrets qui démontrent mes compétences</p>
+            </div>
+            
+            <div class="projects-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="school">Scolaire</button>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet en direct">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M12 16L16 12L12 8" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M8 12H16" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Code source sur GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                        <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.04 17.65 15.95 17.18 15.75 16.75C15.55 16.32 15.24 15.96 14.85 15.7C17.25 15.45 19.75 14.5 19.75 9.45C19.75 8.25 19.35 7.2 18.65 6.35C18.95 5.45 18.95 4.45 18.65 3.55C18.65 3.55 17.75 3.25 15.85 4.5C14.25 4.1 12.55 4.1 10.95 4.5C9.05 3.25 8.15 3.55 8.15 3.55C7.85 4.45 7.85 5.45 8.15 6.35C7.45 7.2 7.05 8.25 7.05 9.45C7.05 14.5 9.55 15.45 11.95 15.7C11.55 15.95 11.25 16.3 11.05 16.75C10.85 17.2 10.75 17.65 10.75 18.15V22" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Professionnel</h3>
+                        <p>Site web personnel responsive développé avec les dernières technologies web modernes</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Ajoutez d'autres projets ici -->
+                <div class="project-card" data-category="school">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M12 16L16 12L12 8" stroke="currentColor" stroke-width="2"/>
+                                        <path d="M8 12H16" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Projets Académiques TI</h3>
+                        <p>Applications console et algorithmes développés dans le cadre de ma formation en Technologie de l'Informatique</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Langage C</span>
+                            <span class="tech-tag">Algorithmie</span>
+                            <span class="tech-tag">Structures de données</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card coming-soon" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="coming-soon-text">Bientôt</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Application Web Dynamique</h3>
+                        <p>Projet en cours de développement avec des fonctionnalités avancées</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SECTION OBJECTIFS AMÉLIORÉE === -->
+    <section id="objectifs" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ma Vision & Objectifs</h2>
+                <p class="section-subtitle">De l'apprentissage à l'expertise professionnelle</p>
+            </div>
+            
+            <div class="objectives-timeline">
+                <div class="objective-phase">
+                    <div class="phase-header">
+                        <div class="phase-icon">🎯</div>
+                        <h3>Court Terme (2024)</h3>
+                    </div>
+                    <ul class="phase-goals">
+                        <li>✅ Maîtriser React.js et Node.js</li>
+                        <li>✅ Développer 3 projets full stack complets</li>
+                        <li>✅ Apprendre les bases de données SQL/NoSQL</li>
+                        <li>✅ Obtenir mon Baccalauréat TI</li>
+                    </ul>
+                </div>
+                
+                <div class="objective-phase">
+                    <div class="phase-header">
+                        <div class="phase-icon">🚀</div>
+                        <h3>Moyen Terme (2025)</h3>
+                    </div>
+                    <ul class="phase-goals">
+                        <li>🔹 Spécialisation en développement mobile</li>
+                        <li>🔹 Maîtrise des architectures cloud</li>
+                        <li>🔹 Premières expériences professionnelles</li>
+                        <li>🔹 Contribution à des projets open source</li>
+                    </ul>
+                </div>
+                
+                <div class="objective-phase">
+                    <div class="phase-header">
+                        <div class="phase-icon">💼</div>
+                        <h3>Long Terme (2026+)</h3>
+                    </div>
+                    <ul class="phase-goals">
+                        <li>🌟 Devenir développeur full stack senior</li>
+                        <li>🌟 Expert en architecture logicielle</li>
+                        <li>🌟 Mentor et formateur en développement</li>
+                        <li>🌟 Entrepreneur dans la tech camerounaise</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SECTION CONTACT AVANCÉE === -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Travaillons Ensemble</h2>
+                <p class="section-subtitle">Discutons de vos projets et de mes compétences</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Prenez contact avec moi</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:nguezanarobert16@gmail.com">nguezanarobert16@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Téléphone</h4>
+                            <a href="tel:+237640246820">+237 640 246 820</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Localisation</h4>
+                            <p>Extrême-Nord, Cameroun</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Suivez mon parcours</h4>
+                        <div class="social-links">
+                            <!-- Ajoutez vos liens sociaux ici -->
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.04 17.65 15.95 17.18 15.75 16.75C15.55 16.32 15.24 15.96 14.85 15.7C17.25 15.45 19.75 14.5 19.75 9.45C19.75 8.25 19.35 7.2 18.65 6.35C18.95 5.45 18.95 4.45 18.65 3.55C18.65 3.55 17.75 3.25 15.85 4.5C14.25 4.1 12.55 4.1 10.95 4.5C9.05 3.25 8.15 3.55 8.15 3.55C7.85 4.45 7.85 5.45 8.15 6.35C7.45 7.2 7.05 8.25 7.05 9.45C7.05 14.5 9.55 15.45 11.95 15.7C11.55 15.95 11.25 16.3 11.05 16.75C10.85 17.2 10.75 17.65 10.75 18.15V22" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Envoyer le message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === FOOTER AMÉLIORÉ === -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Nguezana Robert</h3>
+                    <p>Futur Développeur Full Stack passionné par la création de solutions digitales innovantes</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#accueil">Accueil</a>
+                    <a href="#competences">Compétences</a>
+                    <a href="#projets">Projets</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nguezana Robert. Tous droits réservés.</p>
+                <p>Développé avec ❤️ en HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- === BACK TO TOP BUTTON === -->
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M18 15L12 9L6 15" stroke="currentColor" stroke-width="2"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
